@@ -1,6 +1,6 @@
 cask "everundo" do
-  version "1.1.0,49"
-  sha256 "7465a0d63a1d8a370ac2635c9514014a3ef464df5172d77120338859a2e7abd9"
+  version "1.1.1,50"
+  sha256 "0ae09799ce385585cb9a9a11003137b83b3e49596bed3eb9dff48ac0a6e2fb8d"
 
   url "https://updates.everundo.com/builds/#{version.csv.second}/EverUndo-#{version.csv.second}-universal.zip"
   name "EverUndo"
